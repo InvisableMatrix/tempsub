@@ -105,6 +105,9 @@ vless://fe7b0699-6520-4ebd-8f98-1ff49adc560a@104.17.57.112:2087?encryption=none&
 vless://fe7b0699-6520-4ebd-8f98-1ff49adc560a@172.67.78.92:2096?encryption=none&security=tls&sni=1.n-g.cc.cd&fp=chrome&type=ws&host=1.n-g.cc.cd&path=%2F#CF-86
 https://b.wazhua.org/web?token=4f43e5f6a7c581fd71ad9e97474666e8
 https://link123.52pokemon66.cc/api/v1/client/subscribe?token=bddb14c32f20b2b74c4985409d8f94e8
+https://base64.bigwatermelon.org/s?token=e11b383a6ed8323d5b94d76197389385
+https://getinfo.bigwatermelon.org/s?token=45c6db1eb6baf5257acca987fedd9411
+https://getinfonew.bigbigwatermelon.com/s?token=af817d20fe4395d61de0d8581745bd21
 `;
 
 let urls = [];
