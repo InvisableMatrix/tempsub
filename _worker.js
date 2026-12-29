@@ -16,7 +16,8 @@ let MainData = `
 vless://6b7b8f5c-b40b-4aba-acbd-72f7b53a0888@162.159.251.160:443?encryption=none&security=tls&sni=fn.watermatrix.eu.org&fp=random&type=ws&host=fn.watermatrix.eu.org&path=%2F%3Fed%3D2560#Main01
 vless://6b7b8f5c-b40b-4aba-acbd-72f7b53a0888@141.101.114.122:443?encryption=none&security=tls&sni=fn.watermatrix.eu.org&fp=random&type=ws&host=fn.watermatrix.eu.org&path=%2F%3Fed%3D2560#Main02
 vless://6b7b8f5c-b40b-4aba-acbd-72f7b53a0888@185.193.28.220:443?encryption=none&security=tls&sni=fn.watermatrix.eu.org&fp=random&type=ws&host=fn.watermatrix.eu.org&path=%2F%3Fed%3D2560#Main03
-vless://9e795e84-f01a-455c-8ae0-7b93f40eb14a@fh.iping.ggff.net:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=iping.ggff.net&fp=chrome&pbk=Lp9g-RXX1BLWGcy6dCcwHi7Bo40KMEq1XCukYjfU8kE&sid=d552&spx=%2F&type=tcp&headerType=none#Google%20scholar
+vless://9e795e84-f01a-455c-8ae0-7b93f40eb14a@fh.iping.ggff.net:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=iping.ggff.net&fp=chrome&pbk=Lp9g-RXX1BLWGcy6dCcwHi7Bo40KMEq1XCukYjfU8kE&sid=d552&spx=%2F&type=tcp&headerType=none#Google%20scholar1
+hysteria2://71a5a478-02eb-4319-b1ef-c5562cc0425f@42.200.173.106:443?sni=www.78778m.cn&insecure=1#Google%20Scholar%202
 trojan://03cfac55-eaf6-46e7-b901-5df04fc9f888@192.0.63.127:443?security=tls&sni=beam.redsalt.cc.cd&fp=chrome&type=ws&host=beam.redsalt.cc.cd&path=%2F%3Fed%3D2048#US-1
 trojan://03cfac55-eaf6-46e7-b901-5df04fc9f888@192.0.63.127:443?security=tls&sni=beam.redsalt.cc.cd&fp=chrome&type=ws&host=beam.redsalt.cc.cd&path=%2F%3Fed%3D2048#US-2
 trojan://03cfac55-eaf6-46e7-b901-5df04fc9f888@205.233.181.239:443?security=tls&sni=beam.redsalt.cc.cd&fp=chrome&type=ws&host=beam.redsalt.cc.cd&path=%2F%3Fed%3D2048#US-3
